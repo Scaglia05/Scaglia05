@@ -18,6 +18,6 @@
     <text x="20" y="38" class="nome">agentes-claude</text>
     <text x="20" y="66" class="desc">Seis agentes para o Claude Code:</text><text x="20" y="84" class="desc">planejam, implementam, criam telas,</text><text x="20" y="102" class="desc">revisam e auditam com o menor custo, c…</text>
     <rect x="20" y="117" width="72" height="18" rx="9" class="pilula"/><text x="56" y="130" class="topico">ai-agents</text><rect x="97.80000000000001" y="117" width="84" height="18" rx="9" class="pilula"/><text x="140" y="130" class="topico">claude-code</text><rect x="188.0" y="117" width="53" height="18" rx="9" class="pilula"/><text x="215" y="130" class="topico">python</text>
-    <circle cx="25" cy="150" r="5" fill="#3572A5"/><text x="35" y="154" class="meta">Python</text><text x="280" y="154" class="meta" text-anchor="end">12/12/2026</text>
+    <circle cx="25" cy="150" r="5" fill="#3572A5"/><text x="35" y="154" class="meta">Python</text><text x="280" y="154" class="meta" text-anchor="end">13/12/2026</text>
   </g>
 </svg>
