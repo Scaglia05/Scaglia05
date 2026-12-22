@@ -43,9 +43,9 @@ public class GuilhermeScaglia : Developer
 
 <!-- PROJETOS:INICIO -->
 <p align="center">
-  <a href="https://github.com/Scaglia05/LibrasLens"><img src="./cards/projeto-1.svg" width="32%" alt="LibrasLens" /></a>
-  <a href="https://github.com/Scaglia05/agentes-claude"><img src="./cards/projeto-2.svg" width="32%" alt="agentes-claude" /></a>
-  <a href="https://github.com/Scaglia05/finflow"><img src="./cards/projeto-3.svg" width="32%" alt="finflow" /></a>
+  <a href="https://github.com/Scaglia05/radar-produtos-apresentacao"><img src="./cards/projeto-1.svg" width="32%" alt="radar-produtos-apresentacao" /></a>
+  <a href="https://github.com/Scaglia05/LibrasLens"><img src="./cards/projeto-2.svg" width="32%" alt="LibrasLens" /></a>
+  <a href="https://github.com/Scaglia05/agentes-claude"><img src="./cards/projeto-3.svg" width="32%" alt="agentes-claude" /></a>
 </p>
 <!-- PROJETOS:FIM -->
 
