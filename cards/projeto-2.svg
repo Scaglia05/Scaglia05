@@ -15,9 +15,9 @@
       <rect width="300" height="4" fill="#08D9D6"/>
     </g>
     <rect x=".5" y=".5" width="299" height="169" rx="12" fill="none" stroke="#30363d"/>
-    <text x="20" y="38" class="nome">LibrasLens</text>
-    <text x="20" y="66" class="desc">Tradutor de LIBRAS em tempo real com IA</text><text x="20" y="84" class="desc">(LSTM) e MediaPipe. Converte gestos</text><text x="20" y="102" class="desc">capturados via webcam em texto e voz…</text>
-    <rect x="20" y="117" width="103" height="18" rx="9" class="pilula"/><text x="71" y="130" class="topico">acessibilidade</text><rect x="128.8" y="117" width="28" height="18" rx="9" class="pilula"/><text x="143" y="130" class="topico">ia</text><rect x="163.20000000000002" y="117" width="53" height="18" rx="9" class="pilula"/><text x="190" y="130" class="topico">libras</text><rect x="222.40000000000003" y="117" width="41" height="18" rx="9" class="pilula"/><text x="243" y="130" class="topico">lstm</text>
-    <circle cx="25" cy="150" r="5" fill="#3572A5"/><text x="35" y="154" class="meta">Python</text><text x="280" y="154" class="meta" text-anchor="end">20/12/2026</text>
+    <text x="20" y="38" class="nome">Yuta.FactoryOps</text>
+    <text x="20" y="66" class="desc">A plataforma FactoryOps é um ecossistema</text><text x="20" y="84" class="desc">industrial de alta tecnologia projetado</text><text x="20" y="102" class="desc">pela YUTA LTDA para unificar o…</text>
+    
+    <circle cx="25" cy="150" r="5" fill="#178600"/><text x="35" y="154" class="meta">C#</text><text x="280" y="154" class="meta" text-anchor="end">23/12/2026</text>
   </g>
 </svg>

@@ -43,9 +43,9 @@ public class GuilhermeScaglia : Developer
 
 <!-- PROJETOS:INICIO -->
 <p align="center">
-  <a href="https://github.com/Scaglia05/radar-produtos-apresentacao"><img src="./cards/projeto-1.svg" width="32%" alt="radar-produtos-apresentacao" /></a>
-  <a href="https://github.com/Scaglia05/LibrasLens"><img src="./cards/projeto-2.svg" width="32%" alt="LibrasLens" /></a>
-  <a href="https://github.com/Scaglia05/agentes-claude"><img src="./cards/projeto-3.svg" width="32%" alt="agentes-claude" /></a>
+  <a href="https://github.com/Scaglia05/fho-data-auto-mpg"><img src="./cards/projeto-1.svg" width="32%" alt="fho-data-auto-mpg" /></a>
+  <a href="https://github.com/Scaglia05/Yuta.FactoryOps"><img src="./cards/projeto-2.svg" width="32%" alt="Yuta.FactoryOps" /></a>
+  <a href="https://github.com/Scaglia05/irrigacao-inteligente"><img src="./cards/projeto-3.svg" width="32%" alt="irrigacao-inteligente" /></a>
 </p>
 <!-- PROJETOS:FIM -->
 
