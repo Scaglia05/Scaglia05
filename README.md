@@ -43,8 +43,8 @@ public class GuilhermeScaglia : Developer
 
 <!-- PROJETOS:INICIO -->
 <p align="center">
-  <a href="https://github.com/Scaglia05/LibrasLens"><img src="./cards/projeto-1.svg" width="32%" alt="LibrasLens" /></a>
-  <a href="https://github.com/Scaglia05/radar-produtos-app"><img src="./cards/projeto-2.svg" width="32%" alt="radar-produtos-app" /></a>
+  <a href="https://github.com/Scaglia05/radar-produtos-app"><img src="./cards/projeto-1.svg" width="32%" alt="radar-produtos-app" /></a>
+  <a href="https://github.com/Scaglia05/LibrasLens"><img src="./cards/projeto-2.svg" width="32%" alt="LibrasLens" /></a>
   <a href="https://github.com/Scaglia05/fho-data-auto-mpg"><img src="./cards/projeto-3.svg" width="32%" alt="fho-data-auto-mpg" /></a>
 </p>
 <!-- PROJETOS:FIM -->
